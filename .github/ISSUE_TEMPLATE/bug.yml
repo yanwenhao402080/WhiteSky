@@ -1,0 +1,60 @@
+name: 故障反馈
+description: 报告安装、桌宠互动、引擎、悬浮窗或语音问题
+title: "[故障] "
+body:
+  - type: markdown
+    attributes:
+      value: "本页面公开可见。请勿提交个人文件或密钥。安全漏洞请按 SECURITY.md 私下报告。"
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 平台
+      options:
+        - Windows
+        - Android
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 软件版本和系统版本
+      placeholder: "例如 Windows 11 24H2，白昼微风 3.7.1"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: 设备信息
+      description: "电脑可填显卡型号和显示刷新率。手机可填机型、WebView 版本及悬浮权限状态。"
+  - type: dropdown
+    id: engine
+    attributes:
+      label: 引擎
+      options:
+        - A 分层动画
+        - B Cubism
+        - 两种都有
+        - 不确定或不适用
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: "请从启动开始写，注明角色、动作和触发方式。"
+    validations:
+      required: true
+  - type: textarea
+    id: symptom
+    attributes:
+      label: 预期结果和实际表现
+      description: "如附截图或报错，请先遮盖个人信息、文件路径和语音内容。"
+    validations:
+      required: true
+  - type: checkboxes
+    id: redacted
+    attributes:
+      label: 发布前检查
+      options:
+        - label: "我已检查内容，没有上传密钥、私人录音或敏感日志。"
+          required: true

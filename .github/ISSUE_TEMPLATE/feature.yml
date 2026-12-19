@@ -1,0 +1,31 @@
+name: 功能建议
+description: 提议新的互动、体验改进或文档修正
+title: "[建议] "
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 适用平台
+      options:
+        - 两端
+        - Windows
+        - Android
+        - 文档
+    validations:
+      required: true
+  - type: textarea
+    id: need
+    attributes:
+      label: 你想解决什么问题？
+      description: "请说明使用场景，涉及角色或动作时写清名称。"
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 你希望怎样操作，看到什么结果？
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: "不要附上未获授权的图像、音频、私密资料或 API 密钥。"
