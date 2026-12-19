@@ -1,0 +1,24 @@
+WhiteSky · Windows x64 model worker
+==================================
+
+CPython 3.12.10, Windows embeddable distribution (64-bit)
+https://www.python.org/ftp/python/3.12.10/python-3.12.10-embed-amd64.zip
+SHA-256 4acbed6dd1c744b0376e3b1cf57ce906f9dc9e95e68824584c8099a63025a3c3
+See LICENSE.txt. The local python312._pth adds Lib\site-packages.
+All other distribution files were retained unchanged.
+
+live2d-py 1.1.1 (cp311-abi3-win_amd64)
+https://pypi.org/project/live2d-py/1.1.1/
+SHA-256 35c959aad2c7bdb0e46b2fbb92d8f367fe831bd8b515703d4e85e45e1f4fa3ae
+Copyright (c) 2024 Arkueid. MIT license for the Python binding.
+See Lib\site-packages\live2d_py-1.1.1.dist-info\licenses\LICENSE.
+The wheel contents are unchanged. Only the native model API is used.
+
+Live2D Cubism is a product of Live2D Inc. Live2D terms apply separately
+to Cubism components. Review the applicable release terms before reusing
+or distributing any application or component.
+https://www.live2d.com/en/sdk/license/
+
+Windows prerequisite if MSVCP140.dll is missing:
+Microsoft Visual C++ Redistributable, x64 (v14)
+https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist/

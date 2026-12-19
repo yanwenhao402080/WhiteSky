@@ -1,0 +1,158 @@
+﻿白昼微风 3.7.1    /    GPT 星轨编年史
+
+新版史料和逐幕来源见「模型进化史与资料来源.txt」。动画使用本地网格、排版和实时计算的机械装置，沿用旧版角色与图标。
+
+白昼微风 3.7.0    /    GPT 时光剧场
+
+GPT / ChatGPT 官方图形资源
+以下图形均由 OpenAI 提供，商标归 OpenAI 所有。本桌宠为个人创作，与 OpenAI 官方产品无隶属关系。
+ChatGPT 网页图标来自 https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/favicon.6a33781f61.svg
+Codex 黑白云终端图标、Dot 静态图标及工具符号取自 https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/icons-301d052732441640.svg
+入口 https://chatgpt.com/    品牌说明 https://openai.com/brand/
+按官方文件中的 viewBox 与填充规则，将原始 SVG 路径栅格化为适用于明暗背景的透明 PNG 并嵌入 GptMarks.art。没有独立品牌图标的功能使用工具图形和文字。
+  codex    codex-icon-codex-regular-24
+  dot    codex-icon-dot-blossie-regular-24
+  agent    codex-icon-agent-regular-32
+  voice    codex-icon-voice-regular-20
+  openai    codex-icon-openai-logo-regular-lg-regular-32
+  brain    codex-icon-brain-regular-20
+  video    codex-icon-video-light-20
+  globe    codex-icon-globe-regular-32
+  book    codex-icon-book-open-light-32
+  code    codex-icon-code-regular-24
+  edit    codex-icon-generate-edit-light-20
+  reload    codex-icon-arrow-rotate-clockwise-regular-20
+  shield    codex-icon-shield-checkmark-regular-32
+  more    codex-icon-ellipsis-horizontal-regular-24
+  search    codex-icon-magnifying-glass-md-light-24
+  mic    codex-icon-microphone-regular-24
+  bolt    codex-icon-bolt-light-20
+  thumb    codex-icon-thumb-up-light-20
+  star    codex-icon-star-fill-regular-16
+  image    codex-icon-photo-regular-20
+  bug    codex-icon-ladybug-light-20
+  heart    codex-icon-heart-regular-16
+  history    codex-icon-clock-arrow-rotate-counterclockwise-light-32
+  warning    codex-icon-exclamation-mark-triangle-regular-24
+  magic    codex-icon-magic-wand-light-20
+  spark    codex-icon-sparkles-light-20
+  clock    codex-icon-clock-regular-32
+  token    codex-icon-credits-light-16
+  offline    codex-icon-globe-slash-light-20
+  paint    codex-icon-paint-palette-light-20
+SVG SHA-256
+  chat.svg    2021463DF9935DDA89CEF407AA564BCED9D83B4F9B6AE8945D649E56676624F0
+  icons.svg    301D0527324416407539EA205F97BC5F773AB98EA4E16AFDDFEC9AD6CA6D5600
+
+Sora by OpenAI 的 iOS 图标直接取自 Apple App Store 的应用图标 CDN。原 PNG 已完整内嵌，400 × 400 像素。
+https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3a/90/99/3a909910-5ffa-259e-b858-7a274175599b/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/400x400.png
+应用 ID 6744034028，链接索引 https://apps.appfollow.io/ios/sora-by-openai/6744034028?country=us
+Sora PNG SHA-256   DA7ED808026DA327DD815678081116013AC92A66DB52E9A8EA50195D5C34A733
+
+
+GPT 立绘、角和发片沿用本工程原版。喝水降温采用本次提供的透明原画「GPT娘_左手握冰水杯_白皙版.png」。
+GptGlass.png 为原始 PNG，无重绘。SHA-256 为 2E5777ED985C4062E3394394B18D5D1D4AD247DFF35DFD864479B6C430B9D1B6。
+GptDoll.png 根据 GPT 娘原设定生成，属于本项目的毛绒玩偶素材。运行时用局部网格带动眼睛、发尾、吊穗和坐姿回弹。
+轨道、行星、道具、场景和拟人表情属于桌宠演出。
+
+往期资源记录
+
+白昼微风 3.6.13   /   Claude 申诉驳回
+本版沿用原有图标。申诉书、扫描、盖章和切纸为本地动画，驳回过程不使用手部素材。
+
+白昼微风 3.6.12   /   Claude 原画动作
+
+三张透明 PNG 均由用户提供，裁剪、分区和动态变形在本地运行时完成。以下列出源文件对应关系和资源 SHA-256。
+
+Claude_举纸双手与小臂.png  →  Pet31\ClaudeLetter.png
+75469786E41775C3C3FE04F637B9812E662B41F830C1B26BD5CBAA92E9F9EBFE
+
+Claude_左手握咖啡杯_画面右侧.png  →  Pet31\ClaudeLatte.png
+1035DAF07F6732F01E7F8FDD934FDEBD257D31E83AC0F03CA1247D92BCFC7EF0
+
+Claude_Q版毛绒坐姿娃娃.png  →  Pet31\ClaudePlush.png
+A8B5B58626F5C68B4D02809338483E45B66DEA7C4F4F5CC6D34F2D04F0BC71D1
+
+白昼微风 3.6.9   /   Gemini 反重力
+
+Gemini · Google 生态动作图标来源
+以下图片取自官方站点，运行时从本地资源读取。原 PNG 按原样使用，WebP 无损转存为 PNG，SVG 由 librsvg 栅格化为透明 PNG。字母弹跳使用同一透明 Google 字标按字形分隔。
+
+google.png   https://www.gstatic.com/marketing-cms/assets/images/a8/cd/13111d7c4969a9969e67ec9ba24e/logo-googleg-gradient-color-2x-web-96dp.webp
+antigravity.png   https://antigravity.google/assets/image/antigravity-logo.png
+chrome.png   https://www.gstatic.com/marketing-cms/assets/images/70/13/80b12e8440858a2adbb93163bbca/chrome.png
+gmail.png   https://www.gstatic.com/marketing-cms/assets/images/3b/69/c8499c0b4d33a35b4cd4ca975e79/logo-gmail-2026-color-2x-web-64dp.webp
+drive.png   https://www.gstatic.com/marketing-cms/assets/images/53/ed/91a2405a4aa28e40fc8c4d5d934d/logo-drive-2026-color-2x-web-64dp.webp
+youtube.png   https://www.gstatic.com/marketing-cms/assets/images/58/3f/ac28ee8b450e9e21be9d1626708a/youtube.png
+android.png   https://developer.android.com/static/images/brand/android-head_3D.png
+androidbot.png   https://developer.android.com/images/brand/Android_Robot_100.png
+maps.png   https://www.gstatic.com/marketing-cms/assets/images/55/0e/c70d6751460a973c06968f0b64e0/logo-maps-2025-color-2x-web-96dp.webp
+earth.png   https://www.gstatic.com/marketing-cms/assets/images/73/02/5a9bacb742c69d17bb3fb4797890/earth.png
+translate.png   https://www.gstatic.com/marketing-cms/assets/images/98/9d/0deda77e493ba72a8a1d0c7b7ead/translate.png
+waymo.png   https://waymo.com/favicon.png
+deepmind.png   https://storage.googleapis.com/gdm-deepmind-com-prod-public/icons/google_deepmind_2x_96dp.png
+gemini.png   https://www.gstatic.com/marketing-cms/assets/images/a4/97/92c1ec494d129f3fb8d7caa91584/gemini-update.png
+googleword.png   https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png
+banana.png   https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/original_images/nav__dm__nano-banana__large.svg
+veo.png   https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/original_images/nav__dm__veo__large.svg
+lyria.png   https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/original_images/nav__dm__lyria__large.svg
+alphago.png   https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/original_images/nav__dm__alphago__large.svg
+alphafold.png   https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/original_images/nav__dm__alphafold__large.svg
+tpu.png   https://services.google.com/fh/files/misc/google-cloud-legacy-icons.zip   (cloud_tpu/cloud_tpu.svg)
+cloud.png   https://www.gstatic.com/marketing-cms/assets/images/0f/42/74769bfd4584946cd042bff0db47/logo-google-cloud-2026-color-2x-web-64dp.webp
+letter0.png – letter5.png   https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png
+
+产品目录与图标索引
+https://about.google/products/
+https://antigravity.google/
+https://waymo.com/
+https://deepmind.google/
+https://cloud.google.com/icons
+https://developer.android.com/distribute/marketing-tools/brand-guidelines
+
+Android is a trademark of Google LLC.
+The Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the Creative Commons 3.0 Attribution License.
+https://creativecommons.org/licenses/by/3.0/
+各商标及标识的权利归相应权利人所有。本应用与相关公司没有隶属或代言关系。
+Gemini 科学场景   /   GemWorld.art
+Waymo Driver 车辆原图取自 Waymo 德国页面的透明 Jaguar I-PACE 素材。车上的品牌图案保留自官方原图，车轮转动、雷达扫描和点云为桌宠动画。
+https://waymo.com/waymo-in-germany/
+https://lh3.googleusercontent.com/IPS5btj17exPbX9Vt4fBW1CvQKCaLnffahy-XUH6oixaToMvXdf9v4CjmR8OYmRJr38jo8V64DoqF2d-BDcYHN0rKV5H7xBFSIk=e365-s1440
+地球动画使用 Solar System Scope 发布的 Earth Day Map、Earth Night Map、Earth Clouds，按 CC BY 4.0 署名。原图等比缩放至 1024×512、JPEG 重编码，运行时作球面投影、动态光照和云层混合。该纹理不代表 Google Earth 产品画面。
+https://www.solarsystemscope.com/textures/
+https://creativecommons.org/licenses/by/4.0/
+https://www.solarsystemscope.com/textures/download/2k_earth_daymap.jpg
+https://www.solarsystemscope.com/textures/download/2k_earth_nightmap.jpg
+https://www.solarsystemscope.com/textures/download/2k_earth_clouds.jpg
+AlphaGo 第二局前 37 手位置参考 2016 年 3 月 10 日公开棋谱，候选点光效为演示。
+https://deepmind.google/research/alphago/
+https://github.com/akitaonrails/frank_go/blob/main/data/games/famous/2016-alphago-lee-sedol-game-2.sgf
+导航路线、蛋白折叠和 TPU 集群是离线绘制的示意场景。
+
+白昼微风 3.6.5　　昇腾训练场素材记录
+
+华为绽放及双标联动
+华为官网 https://www.huawei.com/cn/
+官网 SVG 等比栅格化，保留红色图形和下方 HUAWEI 字样
+https://www.huawei.com/-/media/htemplate-home/1.0.1.20251205144752/components/assets/img/favicon-logo.svg
+训练卡展台使用华为消费者业务官网的横版标识
+https://consumer-res.huawei.com/etc/designs/huawei-cbg-site/clientlib-campaign-v4/common-v4/images/logo.png
+DeepSeek 蓝鲸沿用用户提供的标志，程序从 ImportedMarks.art 读取。
+
+昇腾训练卡及机柜
+华为计算产品图库 · Atlas 300T 训练卡（型号 9000）
+https://info.support.huawei.com/computing/tools/gallery/enterprise/ascend-computing/detail?currentProduct=112&lang=zh
+https://info.support.huawei.com/computing/infogateway/gallery/v1/images?name=Atlas%20300T_02.png
+
+华为计算产品图库 · Atlas 900 A3 SuperPoD 单柜与整排机柜
+https://info.support.huawei.com/computing/tools/gallery/enterprise/ascend-computing/detail?currentProduct=169&lang=zh
+https://info.support.huawei.com/computing/infogateway/gallery/v1/images?name=Atlas%20900%20A3%20SuperPoDoffline_19.png
+https://info.support.huawei.com/computing/infogateway/gallery/v1/images?name=Atlas%20900%20A3%20SuperPoDoffline_17.png
+
+换卡开场的 NVIDIA A100 PCIe 和 NVIDIA 字标
+https://www.nvidia.com/en-us/data-center/a100/
+https://www.nvidia.com/content/dam/en-zz/Solutions/Data-Center/a100/nvidia-a100-pcie-3qtr-top-left-2c50-d@2x.jpg
+https://www.nvidia.com/content/dam/en-zz/Solutions/about-nvidia/logo-and-brand/nvidia-logo-horz.svg
+
+以上图像及标志归各自权利人所有。桌宠使用本地内嵌的等比缩小资源，无需联网获取图片。
+动画中的切换、卡片汇聚、机柜组合、数据流、训练进度和双标联动是创意演示。训练卡和超节点分别使用两种产品的官方图片。动画不描述实际的内部装配、兼容性、性能或商业合作关系。程序不会执行训练任务或读写硬件状态。

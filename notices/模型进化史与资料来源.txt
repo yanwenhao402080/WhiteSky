@@ -1,0 +1,100 @@
+﻿白昼微风 3.7.1   /   星轨编年史
+GPT 的演进与同期研究    ·    2018 — 2026
+
+点击桌宠前方的模型名，或星轨右侧的暂停键，就能在动画内阅读。拖动底部光点可逐幕查看。
+这里收录片中 18 幕及公开出处。日期按相应研究、预览或产品介绍时间记录。CLIP 等为同时期的相关研究。演出中的机械装置、星象和拟人独白均为艺术表现。
+    
+01    2018.06.11    GPT-1
+从书页中学习语言  ·  先预训练，再为任务微调
+Transformer 逐词预测下文，先从无标注文本学会语言规律，再用标注样本学习分类与推断。
+https://openai.com/index/language-unsupervised/
+
+02    2019.02.14    GPT-2
+15 亿参数的续写实验  ·  只给开头，也能续写故事
+研究团队从约 800 万个网页取材。预测下一个词的训练，也让模型在未专门训练时尝试生成摘要。
+https://openai.com/index/better-language-models/
+
+03    2020.05.28    GPT-3
+1750 亿参数  ·  看几个例子，照着做新题
+把几组问题和答案放进提示，模型就能按示例翻译或回答问题。整个过程无需更新模型权重。
+https://openai.com/index/language-models-are-few-shot-learners/
+
+04    2021.01.05    CLIP
+让图像和文字相遇  ·  用配对的图文学习视觉
+同一张照片，哪句描述最贴切？对比学习让匹配的图文彼此靠近。给出类别名称，就能尝试图像分类。
+https://openai.com/index/clip/
+
+05    2021.08.10    Codex
+把一句话写成代码  ·  从自然语言到多种编程语言
+在 GPT-3 的基础上学习大量源码，把日常描述转成 Python 等代码。早期 GitHub Copilot 由此获得支持。
+https://openai.com/index/openai-codex/
+
+06    2022.01.27    InstructGPT
+让人来评选好回答  ·  从人类反馈中学习指令
+标注员先示范，再给候选回答排序。研究团队用排名训练奖励模型，再用强化学习调整回答方式。
+https://openai.com/index/instruction-following/
+
+07    2022.11.30    ChatGPT
+从续写走向对话  ·  基于 GPT-3.5 的对话预览
+早期 ChatGPT 基于 GPT-3.5 微调。训练员分别扮演用户和助手，让模型练习追问、解释和纠错。
+https://openai.com/index/chatgpt/
+
+08    2023.03.14    GPT-4
+把图片放进问题里  ·  图像和文字共同作为输入
+研究演示把草图、照片与问题交给同一模型，由它用文字作答。当时图像输入仍处在研究预览期。
+https://openai.com/index/gpt-4-research/
+
+09    2023.11.06    GPT-4 Turbo
+上下文扩至 128K  ·  一次容纳更长的文档
+预览版可读入 128K 个 token，研究者能在同一次请求中，对照长文中相距很远的段落。
+https://openai.com/index/new-models-and-developer-products-announced-at-devday/
+
+10    2024.05.13    GPT-4o
+让声音直接进入模型  ·  文字、图像和声音一起学
+一套网络直接处理多种输入输出。发布时公布的语音响应测试中，平均约 320 毫秒，最快 232 毫秒。
+https://openai.com/index/hello-gpt-4o/
+
+11    2024.09.12    o1-preview
+回答之前，先想一想  ·  给推理更多时间
+遇到数学或编程难题时，模型在作答前尝试不同策略，识别错误后再调整解题步骤。
+https://openai.com/index/introducing-openai-o1-preview/
+
+12    2025.04.14    GPT-4.1
+百万级上下文  ·  在长资料里寻找线索
+API 支持最长 100 万个 token。模型可以同时参考多份文档，也能跨文件追踪代码里的依赖。
+https://openai.com/index/gpt-4-1/
+
+13    2025.08.07    GPT-5
+快答与深思分工  ·  按问题难度选择回答方式
+首发的 ChatGPT 系统会综合判断问题复杂度、工具需求和用户意图，实时选择快速回答或深入推理。
+https://openai.com/index/introducing-gpt-5/
+
+14    2026.03.05    GPT-5.4
+从读屏到操作电脑  ·  看截图，定位，再点击
+在 Codex 和 API 中，通用模型原生支持电脑操作，能根据截图发送鼠标键盘动作，再检查结果。
+https://openai.com/index/introducing-gpt-5-4/
+
+15    2026.09.03    GPT-6 Astra
+让工作跨越多个步骤  ·  中途加要求，也能接着做
+长任务中途发生变化时，模型可以保留目标，调整后续步骤，继续编辑代码、表格或演示文稿。
+https://openai.com/index/gpt-6-astra/
+
+16    2026.10.26    GPT-6.1 Terra
+从画面中找准目标  ·  视觉推理与精细操作
+Terra 进入 Work、Codex 和 API。它把图像理解和电脑操作结合，例如识别界面细节，再定位控件。
+https://help.openai.com/en/articles/9624314-model-release-notes
+
+17    2026.11.17    GPT-6.2
+Astra 与 Sol 双星  ·  兼顾推理质量与效率
+Astra 面向复杂推理和专业编程，Sol 兼顾速度与成本。发布评测中两者比前代消耗更少的输出词元。
+https://help.openai.com/en/articles/9624314-model-release-notes
+
+18    2026.12.11    GPT-6.3 Astra
+从构想到作品  ·  编程、设计与研究协作
+同一个项目从构思界面、写代码，到测试和反复修改，都能接续完成。故事走到这里，下一页留给你。
+https://openai.com/index/introducing-gpt-6-3-astra/
+
+补充来源
+GPT-6 Astra 发布记录    https://help.openai.com/en/articles/6825453-chatgpt-release-notes
+Terra 规格    https://developers.openai.com/api/docs/models/gpt-6.1-terra
+模型更新记录    https://help.openai.com/en/articles/9624314-model-release-notes
